@@ -883,164 +883,7 @@
   .faq-item h3 { font-size: 13px; letter-spacing: 0.5px; margin: 0 0 8px; color: #fff; font-family: 'Poppins', sans-serif; font-weight: 500; }
   .faq-item p { font-size: 13px; opacity: 0.72; margin: 0; }
 
-  /* ---------- Rady a poradna (AI search, Gemini) ---------- */
-  .poradna-intro { font-size: 13px; line-height: 1.8; opacity: 0.78; margin: 0 0 18px; }
-  .poradna-disclaimer-top {
-    font-size: 11.5px; line-height: 1.7; opacity: 0.6; margin: 0 0 22px;
-    padding: 12px 14px; border: 1px solid rgba(255,119,0,0.3); border-radius: 10px;
-    background: rgba(255,119,0,0.05);
-  }
-  .crisis-box {
-    font-size: 12.5px; line-height: 1.75; margin: 0 0 18px;
-    padding: 14px 16px; border: 1px solid rgba(255,90,90,0.35); border-radius: 10px;
-    background: rgba(255,90,90,0.08);
-  }
-  .crisis-box strong { color: #ff9a9a; }
-  .footer-crisis { font-size: 11px; opacity: 0.8; margin: 4px 0 10px; line-height: 1.7; }
-  .footer-crisis strong { opacity: 1; }
-  .poradna-search-form {
-    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.18);
-    border-radius: 30px; padding: 6px 8px 6px 20px; transition: 0.25s;
-  }
-  .poradna-search-form:focus-within { border-color: var(--accent-color); box-shadow: 0 0 16px rgba(255,119,0,0.25); }
-  .poradna-search-icon { flex-shrink: 0; opacity: 0.55; font-size: 15px; }
-  .poradna-input-wrap { position: relative; flex: 1 1 160px; min-width: 0; }
-  .poradna-search-input {
-    width: 100%; box-sizing: border-box; background: none; border: none; outline: none; color: #fff;
-    font-family: 'Poppins', sans-serif; font-size: 14px; padding: 10px 26px 10px 0;
-  }
-  .poradna-search-input::placeholder { color: rgba(255,255,255,0.4); }
-  .poradna-clear-btn {
-    position: absolute; right: 0; top: 50%; transform: translateY(-50%);
-    width: 20px; height: 20px; border: none; border-radius: 50%; flex-shrink: 0;
-    background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.65);
-    font-size: 11px; line-height: 1; cursor: pointer; padding: 0;
-    display: flex; align-items: center; justify-content: center; transition: 0.2s;
-  }
-  .poradna-clear-btn:hover { background: rgba(255,119,0,0.2); color: #fff; }
-  .poradna-search-submit {
-    flex-shrink: 0; font-family: 'Orbitron', sans-serif; font-size: 11px; letter-spacing: 1px;
-    background: var(--accent-color); color: #1a0500; border: none; border-radius: 24px;
-    padding: 10px 20px; cursor: pointer; transition: 0.2s; font-weight: 600;
-  }
-  .poradna-search-submit:hover { box-shadow: 0 0 14px var(--accent-color); }
-  .poradna-search-submit:disabled { opacity: 0.5; cursor: default; box-shadow: none; }
-
-  @media (max-width: 460px) {
-    .poradna-search-form { border-radius: 20px; padding: 14px 16px 14px 16px; }
-    .poradna-search-icon { display: none; }
-    .poradna-input-wrap { flex: 1 1 100%; order: 1; }
-    .poradna-search-input { padding: 4px 26px 10px 0; }
-    .poradna-search-submit { flex: 1 1 100%; order: 2; text-align: center; padding: 13px 20px; }
-  }
-
-  .poradna-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
-  .poradna-rate-hint { font-size: 10.5px; opacity: 0.45; margin: 10px 0 0; line-height: 1.5; }
-  .poradna-rate-hint.limit-reached { color: rgba(255,140,140,0.85); opacity: 1; }
-  .poradna-chip {
-    font-size: 11.5px; letter-spacing: 0.3px; color: rgba(255,255,255,0.75);
-    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 20px; padding: 7px 14px; cursor: pointer; transition: 0.2s;
-    font-family: 'Poppins', sans-serif;
-  }
-  .poradna-chip:hover { border-color: var(--accent-color); color: var(--accent-color); background: rgba(255,119,0,0.08); }
-
-  .poradna-result-wrap { margin-top: 26px; min-height: 10px; }
-  .poradna-loading {
-    display: flex; align-items: center; gap: 10px; font-size: 12.5px; opacity: 0.6; padding: 10px 0;
-  }
-  .poradna-loading .spin {
-    width: 15px; height: 15px; border-radius: 50%; flex-shrink: 0;
-    border: 2px solid rgba(255,119,0,0.25); border-top-color: var(--accent-color);
-    animation: poradnaSpin 0.8s linear infinite;
-  }
-  @keyframes poradnaSpin { to { transform: rotate(360deg); } }
-
-  .poradna-answer-card {
-    background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 14px; padding: 20px 20px 16px; animation: poradnaFadeIn 0.4s ease;
-  }
-  @keyframes poradnaFadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-  .poradna-answer-card h4 { margin: 0 0 12px; font-size: 13px; letter-spacing: 0.5px; color: var(--accent-color); }
-  .poradna-answer-body { font-size: 13.5px; line-height: 1.8; opacity: 0.88; }
-  .poradna-answer-body p { margin: 0 0 12px; }
-  .poradna-answer-body ul { margin: 0 0 12px; padding-left: 20px; }
-  .poradna-answer-body li { margin-bottom: 6px; }
-  .poradna-answer-body strong { color: #fff; }
-  .poradna-answer-source {
-    font-size: 10.5px; opacity: 0.45; margin-top: 14px; padding-top: 12px;
-    border-top: 1px solid rgba(255,255,255,0.08); line-height: 1.6;
-  }
-  .poradna-answer-actions {
-    display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px;
-  }
-  .poradna-action-btn {
-    font-family: 'Poppins', sans-serif; font-size: 11.5px; letter-spacing: 0.3px;
-    color: rgba(255,255,255,0.75); background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.18); border-radius: 20px;
-    padding: 8px 14px; cursor: pointer; transition: 0.2s; display: inline-flex; align-items: center; gap: 6px;
-  }
-  .poradna-action-btn:hover { border-color: var(--accent-color); color: var(--accent-color); background: rgba(255,119,0,0.08); }
-  .poradna-share-status { font-size: 11px; opacity: 0.55; }
-  .poradna-error {
-    font-size: 12.5px; color: #ff8a8a; background: rgba(255,80,80,0.08);
-    border: 1px solid rgba(255,80,80,0.3); border-radius: 10px; padding: 12px 14px;
-  }
-  .poradna-history { margin-top: 22px; display: flex; flex-direction: column; gap: 10px; }
-  .poradna-history-item {
-    font-size: 12px; opacity: 0.55; cursor: pointer; padding: 8px 12px;
-    border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; transition: 0.2s;
-  }
-  .poradna-history-item:hover { opacity: 1; border-color: var(--accent-color); color: var(--accent-color); }
-
-  .poradna-action-btn.report-btn { color: rgba(255,140,140,0.85); border-color: rgba(255,120,120,0.3); }
-  .poradna-action-btn.report-btn:hover { border-color: #ff6b6b; color: #ff6b6b; background: rgba(255,107,107,0.08); }
-
-  .poradna-report-persistent-btn {
-    display: inline-flex; align-items: center; gap: 6px; margin-top: 22px;
-    font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.3px;
-    color: rgba(255,140,140,0.8); background: transparent;
-    border: 1px solid rgba(255,120,120,0.35); border-radius: 20px;
-    padding: 9px 16px; cursor: pointer; transition: 0.2s;
-  }
-  .poradna-report-persistent-btn:hover { border-color: #ff6b6b; color: #ff6b6b; background: rgba(255,107,107,0.08); }
-
-  /* ---------- Report AI answer modal ---------- */
-  .poradna-report-overlay {
-    position: fixed; inset: 0; background: rgba(0,0,0,0.65); backdrop-filter: blur(3px);
-    display: flex; align-items: center; justify-content: center; z-index: 999; padding: 20px;
-  }
-  .poradna-report-overlay[hidden] { display: none; }
-  .poradna-report-modal {
-    width: 100%; max-width: 420px; background: #1a0f00; border: 1px solid rgba(255,119,0,0.35);
-    border-radius: 16px; padding: 22px 22px 18px; box-shadow: 0 0 40px rgba(0,0,0,0.6);
-  }
-  .poradna-report-modal h3 { margin: 0 0 8px; font-size: 15px; color: #fff; font-family: 'Poppins', sans-serif; font-weight: 500; }
-  .poradna-report-modal p { margin: 0 0 14px; font-size: 12.5px; opacity: 0.75; line-height: 1.6; }
-  .poradna-report-reason {
-    width: 100%; font-family: 'Poppins', sans-serif; font-size: 13px; color: #fff;
-    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.18); border-radius: 10px;
-    padding: 10px 12px; resize: vertical; min-height: 70px; margin-bottom: 12px;
-  }
-  .poradna-report-reason::placeholder { color: rgba(255,255,255,0.4); }
-  .poradna-report-actions { display: flex; gap: 10px; justify-content: flex-end; }
-  .poradna-report-cancel {
-    font-family: 'Poppins', sans-serif; font-size: 12.5px; color: rgba(255,255,255,0.7);
-    background: transparent; border: 1px solid rgba(255,255,255,0.2); border-radius: 20px;
-    padding: 9px 16px; cursor: pointer;
-  }
-  .poradna-report-submit {
-    font-family: 'Poppins', sans-serif; font-size: 12.5px; font-weight: 500; color: #fff;
-    background: #ff6b6b; border: none; border-radius: 20px; padding: 9px 18px; cursor: pointer;
-  }
-  .poradna-report-submit:disabled { opacity: 0.5; cursor: default; }
-  .poradna-report-status { font-size: 11.5px; margin-top: 10px; min-height: 14px; }
-  .poradna-report-status.sending { opacity: 0.6; }
-  .poradna-report-status.error { color: #ff8a8a; }
-  .poradna-report-status.success { color: #7be08a; }
-
-  /* ---------- Vstupní upozornění před sekcemi (Rady a poradna) ---------- */
+  /* ---------- Vstupní upozornění před sekcemi ---------- */
   .section-disclaimer-overlay {
     position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(3px);
     display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 20px;
@@ -1565,51 +1408,6 @@
   }
   .side-nav-install-btn:hover { color: #fff; }
   .side-nav-install-btn .icon { font-size: 15px; flex-shrink: 0; }
-  /* ---------- Kontaktní formulář v levém menu ---------- */
-  .side-nav-contact-toggle {
-    display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%;
-    color: #fff; background: none; border: none; text-align: left; cursor: pointer;
-    font-family: 'Poppins', sans-serif; font-size: 12.5px; letter-spacing: 1px;
-    padding: 11px 10px; border-radius: 8px; opacity: 0.7; transition: 0.25s;
-    border-left: 2px solid transparent; margin-top: 10px; flex-shrink: 0;
-  }
-  .side-nav-contact-toggle:hover, .side-nav-contact-toggle[aria-expanded="true"] {
-    opacity: 1; background: rgba(255,119,0,0.1); border-left-color: var(--accent-color); color: var(--accent-color);
-  }
-  .side-nav-contact-toggle .chevron { font-size: 9px; transition: transform 0.3s ease; }
-  .side-nav-contact-toggle[aria-expanded="true"] .chevron { transform: rotate(180deg); }
-
-  .side-nav-contact-panel {
-    max-height: 0; opacity: 0; overflow: hidden; flex-shrink: 0;
-    transition: max-height 0.5s ease, opacity 0.4s ease, margin 0.5s ease;
-  }
-  .side-nav-contact-panel.open { max-height: 480px; opacity: 1; margin: 10px 0 4px; }
-
-  .side-contact-form { display: flex; flex-direction: column; gap: 8px; }
-  .side-contact-input, .side-contact-textarea {
-    width: 100%; padding: 9px 10px; background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.18); color: #fff; border-radius: 7px;
-    font-family: 'Poppins', sans-serif; font-size: 11.5px; outline: none; transition: 0.2s;
-  }
-  .side-contact-input::placeholder, .side-contact-textarea::placeholder { color: rgba(255,255,255,0.4); }
-  .side-contact-input:hover, .side-contact-input:focus,
-  .side-contact-textarea:hover, .side-contact-textarea:focus {
-    border-color: var(--accent-color); background: rgba(255,119,0,0.06);
-  }
-  .side-contact-textarea { resize: vertical; min-height: 70px; font-family: 'Poppins', sans-serif; }
-  .side-contact-submit {
-    font-family: 'Orbitron', sans-serif; background: rgba(255,255,255,0.04);
-    border: 1px solid var(--accent-color); color: var(--accent-color);
-    padding: 10px; font-size: 10.5px; font-weight: 600; letter-spacing: 1px;
-    border-radius: 7px; cursor: pointer; transition: 0.2s; margin-top: 2px;
-  }
-  .side-contact-submit:hover { background: rgba(255,119,0,0.15); box-shadow: 0 0 10px var(--accent-color); }
-  .side-contact-submit:disabled { opacity: 0.5; cursor: default; box-shadow: none; }
-  .side-contact-status { margin: 2px 0 0; font-size: 10.5px; text-align: center; min-height: 13px; }
-  .side-contact-status.sending { color: rgba(255,255,255,0.55); }
-  .side-contact-status.success { color: var(--accent-color); }
-  .side-contact-status.error { color: #ff6b6b; }
-  .side-contact-thanks { margin: 0; font-size: 11px; color: var(--accent-color); text-align: center; padding: 6px 0; }
 
   .side-nav-lang { display:flex; gap:6px; margin: 0 0 18px; flex-shrink:0; }
   .side-nav-lang a {
@@ -1650,151 +1448,6 @@
   }
 </style>
 <script data-goatcounter="https://uklidnito.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<style>
-  /* ============================================
-     SPOLEČNÉ DÝCHÁNÍ — všichni dýchají ve stejném rytmu podle času serveru Firebase
-     (vlastní overlay, nezávislý na hlavním dechovém cvičení)
-     ============================================ */
-  .together-entry { margin-top: 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
-  .together-entry-btn {
-    display: inline-flex; align-items: center; gap: 9px;
-    padding: 11px 22px; border-radius: 30px; cursor: pointer;
-    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.28);
-    color: #fff; font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.5px;
-    transition: 0.3s;
-  }
-  .together-entry-btn:hover, .together-entry-btn:focus-visible { border-color: var(--accent-color); box-shadow: 0 0 16px rgba(255,119,0,0.28); }
-  .together-entry-btn:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
-  .together-entry-btn.live { border-color: var(--accent-color); animation: togetherLivePulse 2.4s ease-in-out infinite; }
-  @keyframes togetherLivePulse {
-    0%, 100% { box-shadow: 0 0 10px rgba(255,119,0,0.25); }
-    50% { box-shadow: 0 0 26px var(--accent-color); }
-  }
-  .together-entry-count {
-    display: inline-flex; align-items: center; gap: 5px;
-    font-size: 11px; font-weight: 400; opacity: 0.85; color: var(--accent-color);
-  }
-  .together-entry-count[hidden] { display: none; }
-  .together-live-dot {
-    display: inline-block; width: 7px; height: 7px; border-radius: 50%;
-    background: var(--accent-color); box-shadow: 0 0 8px var(--accent-color);
-    animation: togetherDotBlink 2s ease-in-out infinite;
-  }
-  @keyframes togetherDotBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-  .together-entry-note { font-size: 11px; opacity: 0.6; letter-spacing: 0.3px; line-height: 1.5; max-width: 420px; }
-  .together-entry-note:empty { display: none; }
-
-  .together-overlay {
-    position: fixed; inset: 0; z-index: 9999;
-    display: none; flex-direction: column; align-items: center; justify-content: center;
-    background: radial-gradient(circle at 50% 45%, var(--bg-color-1), var(--bg-color-2) 65%, #000000);
-    padding: calc(58px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-right, 0px)) calc(20px + env(safe-area-inset-bottom, 0px)) calc(16px + env(safe-area-inset-left, 0px));
-    overflow-y: auto; overflow-x: hidden; text-align: center;
-  }
-  body.together-active > *:not(.together-overlay) { display: none !important; }
-  body.together-active { overflow: hidden; }
-  body.together-active .together-overlay { display: flex; }
-  @media (max-height: 720px) { .together-overlay { justify-content: flex-start; } }
-
-  .together-close {
-    position: absolute; top: calc(16px + env(safe-area-inset-top, 0px)); right: calc(16px + env(safe-area-inset-right, 0px));
-    width: 36px; height: 36px; border-radius: 50%; z-index: 3;
-    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.15); color: #fff;
-    font-size: 14px; opacity: 0.6; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s;
-  }
-  .together-close:hover, .together-close:focus-visible { opacity: 1; border-color: var(--accent-color); color: var(--accent-color); box-shadow: 0 0 10px var(--accent-color); }
-  .together-close:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
-
-  .together-head { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 8px; }
-  .together-title { font-family: 'Orbitron', sans-serif; font-size: 13px; letter-spacing: 3px; color: #fff; text-shadow: 0 0 14px var(--accent-color); }
-  .together-count { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; opacity: 0.85; max-width: 320px; line-height: 1.5; }
-  .together-count .together-live-dot { flex-shrink: 0; }
-
-  .together-evening-banner {
-    position: relative; z-index: 2; margin-top: 12px; padding: 7px 14px; border-radius: 20px;
-    border: 1px solid var(--accent-color); background: rgba(255,119,0,0.1);
-    font-size: 11px; letter-spacing: 1px; color: #fff; box-shadow: 0 0 14px rgba(255,119,0,0.25);
-    font-variant-numeric: tabular-nums;
-  }
-  .together-evening-banner[hidden] { display: none; }
-
-  .together-stage { position: relative; z-index: 1; width: 270px; height: 270px; margin: 18px auto 0; flex-shrink: 0; }
-  .together-orb {
-    position: absolute; left: 50%; top: 50%; width: 180px; height: 180px; margin: -90px 0 0 -90px;
-    border-radius: 50%; transform: scale(0.62); will-change: transform, opacity;
-    background: radial-gradient(circle, var(--accent-color) 0%, var(--accent-glow) 45%, transparent 72%);
-    filter: blur(6px); opacity: 0.32;
-  }
-  .together-core {
-    position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%;
-    background: radial-gradient(circle, #fff 0%, var(--accent-color) 70%);
-    box-shadow: 0 0 14px var(--accent-color);
-  }
-  .together-dots { position: absolute; inset: 0; will-change: transform; }
-  .together-dot {
-    position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%;
-    background: rgba(255,255,255,0.75); box-shadow: 0 0 6px var(--accent-color);
-  }
-  .together-dot.me { width: 12px; height: 12px; margin: -6px 0 0 -6px; background: var(--accent-color); box-shadow: 0 0 12px var(--accent-color); }
-  .together-hearts { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
-  .together-heart {
-    position: absolute; left: 50%; bottom: 30%; font-size: 20px; line-height: 1; opacity: 0;
-    animation: togetherHeartFloat 3.2s ease-out forwards;
-  }
-  @keyframes togetherHeartFloat {
-    0% { opacity: 0; transform: translate(var(--hx, 0px), 0) scale(0.6); }
-    15% { opacity: 1; }
-    100% { opacity: 0; transform: translate(calc(var(--hx, 0px) * 1.6), -150px) scale(1.15); }
-  }
-
-  .together-phase {
-    margin-top: 16px; min-height: 21px; font-size: 14px; letter-spacing: 2px; text-transform: uppercase;
-    color: var(--accent-color); text-shadow: 0 0 12px var(--accent-color); max-width: 300px; line-height: 1.5;
-  }
-  .together-countdown { margin-top: 6px; font-size: 46px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; color: #fff; text-shadow: 0 0 20px var(--accent-color); min-height: 46px; }
-  .together-rhythm { margin-top: 12px; font-size: 11px; opacity: 0.55; letter-spacing: 0.3px; max-width: 320px; line-height: 1.5; }
-
-  .together-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 18px; max-width: 340px; }
-  .together-actions .btn-breath-ctrl { font-size: 9px; padding: 7px 10px; font-family: 'Orbitron', sans-serif; }
-  /* Oba texty tlačítka (např. POSLAT KLID / POSLÁNO) leží přes sebe ve stejné buňce mřížky
-     a přepíná se jen jejich viditelnost - tlačítko má tak vždy šířku delšího z nich
-     a při změně textu nic neposkočí. */
-  .together-actions .btn-breath-ctrl { display: inline-grid; place-items: center; }
-  .together-actions .tg-lbl { grid-area: 1 / 1; }
-  .together-actions .tg-lbl-b { visibility: hidden; }
-  .together-actions .tg-alt .tg-lbl-a { visibility: hidden; }
-  .together-actions .tg-alt .tg-lbl-b { visibility: visible; }
-
-  .together-info { margin-top: 16px; font-size: 11.5px; opacity: 0.75; line-height: 1.6; max-width: 340px; }
-  .together-link-btn {
-    margin-top: 6px; background: none; border: none; padding: 4px 6px; cursor: pointer;
-    color: var(--accent-color); font-family: 'Poppins', sans-serif; font-size: 11.5px; text-decoration: underline; text-underline-offset: 3px;
-  }
-  .together-stats { margin-top: 12px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; font-size: 10.5px; opacity: 0.55; letter-spacing: 0.3px; }
-  .together-stats b { font-weight: 500; font-variant-numeric: tabular-nums; color: #fff; }
-  /* Číslice v písmu Poppins nemají stejnou šířku - bez pevné šířky by se vycentrovaný řádek
-     při každé změně vteřiny o kousek posunul. */
-  #together-stopwatch { display: inline-block; min-width: 3em; text-align: left; }
-  .together-num { display: inline-block; min-width: 2.6em; text-align: left; font-variant-numeric: tabular-nums; }
-  .together-stats span:empty { display: none; }
-  .together-hint { margin-top: 14px; font-size: 9px; opacity: 0.35; letter-spacing: 1px; text-transform: uppercase; max-width: 320px; line-height: 1.6; }
-
-  /* Sekce "Jak to funguje" - popis společného dýchání */
-  .how-together-title {
-    margin: 34px 0 12px; text-align: center; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
-    color: var(--accent-color); text-shadow: 0 0 10px var(--accent-color);
-  }
-  section.content .how-together-cta { text-align: center; margin: 22px 0 0; opacity: 1; }
-
-  @media (max-width: 380px) {
-    .together-stage { width: 236px; height: 236px; }
-    .together-countdown { font-size: 40px; min-height: 40px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .together-entry-btn.live, .together-live-dot { animation: none; }
-    .together-heart { animation-duration: 1.6s; }
-  }
-</style>
 </head>
 <body class="theme-amber" id="body">
 
@@ -1835,7 +1488,7 @@
 
 
 
-  <div class="side-nav-cta">Krátké, vědecky podložené dechové cvičení zdarma v prohlížeči.</div>
+  <div class="side-nav-cta">Krátké dechové cvičení.</div>
 
   <div class="side-nav-theme">
     <div class="side-nav-theme-label">🎨 Motiv</div>
@@ -2705,12 +2358,6 @@
       <h3>Funguje to na mobilu?</h3>
       <p>Ano, stránka je plně responzivní a na podporovaných telefonech při cvičení jemně vibruje.</p>
     </div>
-    <div class="faq-item">
-    </div>
-    <div class="faq-item">
-    </div>
-    <div class="faq-item">
-    </div>
   </section>
 
 
@@ -2719,6 +2366,7 @@
 <footer>
   <div class="made-in">made in <a href="https://synthlucida.com/index-cz.html" target="_blank" rel="noopener">SYNTHLUCIDA</a></div>
   <div class="made-in">🧭 Všechny appky na jednom místě: <a href="https://synthlucida.com/hub-cz.html" target="_blank" rel="noopener">SYNTHLUCIDA HUB</a></div>
+  <div class="made-in"><a href="privacy.html">Ochrana soukromí</a></div>
 </footer>
 
 
@@ -3155,11 +2803,6 @@
   }
 
   // ---------- Vstupní upozornění před citlivějšími sekcemi ----------
-  // "Články o dýchání" a "Rady a poradna" (AI) zobrazí před prvním vstupem
-  // potvrzovací modál: jde o edukační/relaxační materiál, ne zdravotnický
-  // nástroj, a u AI poradny navíc upozornění, ať si uživatel vygenerovanou
-  // odpověď vždy sám ověří. Zobrazuje se při každém vstupu do sekce
-  // (nepamatuje se), aby na upozornění uživatel nezapomněl.
   const DISCLAIMER_GATED_PANELS = ['clanky'];
   let pendingDisclaimerNav = null;
 
@@ -3178,15 +2821,9 @@
       confirmSectionDisclaimer();
       return;
     }
-    if (id === 'poradna') {
-      bodyEl.innerHTML =
-        '<p>Toto je edukační a relaxační materiál, ne zdravotnický nástroj ani náhrada odborné péče.</p>' +
-        '<p>Odpovědi v této sekci generuje umělá inteligence a mohou obsahovat nepřesnosti či chyby. <strong>Vygenerovanou odpověď si prosím vždy sám/sama ověř</strong> — zejména vše, co se týká zdraví — a v případě potíží se poraď s lékařem nebo jiným kvalifikovaným odborníkem.</p>';
-    } else {
-      bodyEl.innerHTML =
-        '<p>Toto je edukační a relaxační materiál, ne zdravotnický nástroj ani náhrada odborné péče.</p>' +
-        '<p>Články v této sekci slouží jen jako obecná informace a mohou obsahovat nepřesnosti nebo chyby. <strong>Uvedené informace si prosím ověř</strong> a v případě zdravotních potíží se poraď s lékařem nebo jiným kvalifikovaným odborníkem.</p>';
-    }
+        bodyEl.innerHTML =
+      '<p>Toto je edukační a relaxační materiál, ne zdravotnický nástroj ani náhrada odborné péče.</p>' +
+      '<p>Články v této sekci slouží jen jako obecná informace a mohou obsahovat nepřesnosti nebo chyby. <strong>Uvedené informace si prosím ověř</strong> a v případě zdravotních potíží se poraď s lékařem nebo jiným kvalifikovaným odborníkem.</p>';
     overlay.hidden = false;
   };
 
@@ -3249,16 +2886,6 @@
     renderPanel(id);
   });
 
-  // ---------- Zámek sekce "Tvůj pokrok" ----------
-  // Sekce je uzamčená heslem, které se získává přes Gumroad. Po správném
-  // zadání hesla se odemčení uloží do localStorage, ať ho uživatel nemusí
-  // zadávat opakovaně (dokud si nevymaže data prohlížeče). Admin (přihlášený
-  // přes tajný 3x klik na logo + Firebase Auth) zámek vůbec nevidí.
-  // Pozn.: heslo se neukládá jako čitelný text, ale jako SHA-256 otisk, takže
-  // ho nejde jednoduše přečíst pohledem do zdrojového kódu (View Source /
-  // vývojářské nástroje). Skutečné, neobejitelné zabezpečení by ale
-  // vyžadovalo ověření na serveru — tohle je jen zvýšení laťky, ne 100% jistota.
-
   // ---------- Plovoucí šipka nahoru v sekci "Tvůj pokrok" ----------
   (function initProgressScrollTop() {
     const btn = document.getElementById('progress-scrolltop-btn');
@@ -3311,7 +2938,6 @@
 
   (function initPanelFromHash() {
     const hashId = location.hash ? location.hash.slice(1) : '';
-    window.__uklidnitoInitialHash = hashId; // pro odkaz rovnou na Společné dýchání (#spolecne / #together)
     const hashToPanel = { 'jak-funguje': 'sec-jak-funguje', 'techniky': 'sec-techniky', 'faq': 'sec-faq' };
     let startId = null;
     let subId = null;
@@ -3338,73 +2964,6 @@
     scrim.classList.toggle('open', open);
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   };
-
-  // ---------- Kontaktní formulář v menu ----------
-  window.toggleSideNavContact = function(force) {
-    const panel = document.getElementById('side-nav-contact-panel');
-    const btn = document.getElementById('side-nav-contact-toggle');
-    const open = typeof force === 'boolean' ? force : !panel.classList.contains('open');
-    panel.classList.toggle('open', open);
-    if (open) {
-      // Nastavíme max-height přesně podle skutečné výšky obsahu, aby se
-      // formulář nikdy neořízl (dřív byla natvrdo 480px, což na mobilu
-      // s delším formulářem nestačilo a spodek formuláře byl nedostupný).
-      panel.style.maxHeight = panel.scrollHeight + 'px';
-    } else {
-      panel.style.maxHeight = '0px';
-    }
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  };
-
-  // Pokud se obsah panelu změní (např. po odeslání formuláře se zobrazí
-  // poděkování), přepočítáme max-height, ať se nic neuřízne.
-  (function keepContactPanelHeightInSync() {
-    const panel = document.getElementById('side-nav-contact-panel');
-    if (!panel || !window.MutationObserver) return;
-    const observer = new MutationObserver(function () {
-      if (panel.classList.contains('open')) {
-        panel.style.maxHeight = panel.scrollHeight + 'px';
-      }
-    });
-    observer.observe(panel, { childList: true, subtree: true });
-  })();
-
-  // Odeslání formuláře přes Web3Forms AJAX endpoint (fetch) místo běžného
-  // POST přesměrování - stránka se nepřenačítá, takže odpověď přijde znatelně
-  // rychleji a uživatel rovnou vidí "Odesílám…" místo dlouhého čekání naslepo.
-  (function initSideContactForm() {
-    const form = document.getElementById('side-contact-form');
-    if (!form) return;
-    const statusEl = document.getElementById('side-contact-status');
-    const submitBtn = form.querySelector('.side-contact-submit');
-    const endpoint = form.dataset.endpoint;
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      submitBtn.disabled = true;
-      statusEl.textContent = 'Odesílám…';
-      statusEl.className = 'side-contact-status sending';
-
-      const formData = new FormData(form);
-      formData.append('subject', 'Nová zpráva z webu Uklidni To');
-
-      fetch(endpoint, {
-        method: 'POST',
-        body: formData,
-        headers: { 'Accept': 'application/json' }
-      })
-        .then((res) => res.json())
-        .then((data) => {
-          if (!data.success) throw new Error('Odeslání se nezdařilo');
-          form.innerHTML = '<p class="side-contact-thanks">✔ Děkujeme! Zpráva byla odeslána.</p>';
-        })
-        .catch(() => {
-          statusEl.textContent = 'Odeslání se nezdařilo, zkus to prosím znovu.';
-          statusEl.className = 'side-contact-status error';
-          submitBtn.disabled = false;
-        });
-    });
-  })();
 
   // ---------- Stav dechového cvičení ----------
   let breathingActive = false;
@@ -4945,19 +4504,14 @@
   // Tlačítko "Uložit pokrok" v sekci Tvůj pokrok - vše se ukládá automaticky
   // průběžně (saveProgressData se volá po každé změně), takže tohle tlačítko
   // nic navíc technicky nedělá, ale dá uživateli jasnou vizuální jistotu,
-  // že je vše uložené - lokálně, nebo (po admin přihlášení) i do cloudu,
-  // protože saveProgressData je v tom případě přepsaná níže tak, že navíc
-  // pošle data do Firebase (viz pushToCloud).
+  // že je vše uložené - lokálně
   window.manualSaveProgress = function () {
     saveProgressData(progressData);
     const status = document.getElementById('progress-save-status');
     const btn = document.getElementById('progress-save-btn');
-    const isAdmin = !!document.getElementById('admin-badge');
     const time = new Date().toLocaleTimeString('cs-CZ', { hour: '2-digit', minute: '2-digit' });
     if (status) {
-      status.textContent = isAdmin
-        ? '✓ Uloženo v prohlížeči i do cloudu (' + time + ')'
-        : '✓ Uloženo v tomto prohlížeči (' + time + ')';
+      status.textContent = '✓ Uloženo v tomto prohlížeči (' + time + ')';
     }
     if (btn) {
       btn.classList.add('saved');
@@ -7109,7 +6663,6 @@
     if (input) { input.value = ''; input.click(); }
   };
 
-  // Stejná logika slučování jako u cloudové synchronizace níže (viz mergeProgress u admina) -
   // nic se nepřepisuje ani nemaže, jen se doplní dny a záznamy, které v tomto prohlížeči chybí.
   function mergeImportedLogs(local, imported) {
     const byDate = {};
@@ -7327,14 +6880,11 @@
   });
 </script>
 
-<!-- Skrytý přihlašovací dialog: aktivuje se 6x rychlým klikem na logo v hlavičce.
-     Žádné heslo ani tajný klíč tu není a nikdy nebude - ověření běží přes Firebase Authentication
-     (účet se vytváří ručně ve Firebase konzoli, ne v tomto souboru). -->
 <script>
 window.shareApp = async function (btn) {
     const shareData = {
       title: 'Uklidni To',
-      text: 'Krátké, vědecky podložené dechové cvičení zdarma v prohlížeči.',
+      text: 'Krátké dechové cvičení.',
       url: location.href
     };
 
