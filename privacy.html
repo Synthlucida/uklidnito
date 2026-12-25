@@ -112,6 +112,16 @@
   <h2>Připomínky a sdílení</h2>
   <p>Večerní připomínka používá oznámení prohlížeče jen s tvým povolením a funguje, dokud je stránka otevřená. Tlačítko pro sdílení otevře sdílení ve tvém zařízení; komu a co pošleš, rozhoduješ ty.</p>
 
+  <h2>Společné dýchání (Google Firebase)</h2>
+  <p>Společné dýchání používá databázi Google Firebase Realtime Database umístěnou v EU (region europe-west1). Je společná se SYNTHLUCIDA Playerem.</p>
+  <ul>
+    <li>Už hlavní stránka a cvičení se do databáze ptají, kolik lidí právě společně dýchá, aby to mohly ukázat na tlačítku.</li>
+    <li>Po vstupu do místnosti se uloží anonymní záznam o přítomnosti (náhodný identifikátor a čas). Po odchodu se maže; pokud se to nepovede (např. po pádu prohlížeče), smaže ho později aplikace při další návštěvě místnosti.</li>
+    <li>Ukládají se jen souhrnná čísla: kolik lidí ten den dýchalo, kolik minut a kolik bylo posláno srdíček. Žádné jméno, obraz ani zvuk.</li>
+    <li>Tvůj prohlížeč si v localStorage pamatuje datum, kdy tě počítadlo už započítalo.</li>
+  </ul>
+  <p>Při připojení k serverům Google se jim předá tvoje IP adresa a technické údaje o prohlížeči; data mohou být zpracována i mimo EU. Více v <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">informacích o soukromí Firebase</a>.</p>
+
   <h2>Statistika návštěvnosti (GoatCounter)</h2>
   <p>Pro základní statistiku používáme GoatCounter, který nepoužívá cookies a je navržený s ohledem na soukromí. Zpracovávají se souhrnné údaje, například počet zobrazení, typ prohlížeče a přibližná oblast; IP adresa se neukládá. Více v <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">zásadách GoatCounter</a>.</p>
 

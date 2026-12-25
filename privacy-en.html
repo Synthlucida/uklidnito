@@ -112,6 +112,16 @@
   <h2>Reminders and sharing</h2>
   <p>The evening reminder uses browser notifications only with your permission and works while the page is open. The share button opens your device’s sharing menu; you decide what to send and to whom.</p>
 
+  <h2>Breathe together (Google Firebase)</h2>
+  <p>Group breathing uses a Google Firebase Realtime Database located in the EU (region europe-west1). It is shared with SYNTHLUCIDA Player.</p>
+  <ul>
+    <li>The home page and the exercise already ask the database how many people are breathing together, so the button can show it.</li>
+    <li>When you enter the room, an anonymous presence record is stored (a random identifier and a time). It is deleted when you leave; if that fails (e.g. after a browser crash), the app removes it later during another visit to the room.</li>
+    <li>Only totals are kept: how many people breathed that day, for how many minutes, and how many hearts were sent. No name, picture or sound.</li>
+    <li>Your browser remembers in localStorage the date on which you were already counted.</li>
+  </ul>
+  <p>Connecting to Google’s servers passes them your IP address and technical browser data; the data may be processed outside the EU. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a>.</p>
+
   <h2>Visitor statistics (GoatCounter)</h2>
   <p>For basic statistics we use GoatCounter, which uses no cookies and is designed with privacy in mind. It processes aggregate data such as page views, browser type and approximate area; the IP address is not stored. See <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">GoatCounter’s privacy policy</a>.</p>
 
